@@ -31,6 +31,12 @@ dependencies = [
     "torchmetrics>=1.6",  # segmentation.DiceScore,
 ]
 
+[project.urls]
+Homepage = "https://github.com/virdx/mcdino"
+Repository = "https://github.com/virdx/mcdino"
+Issues = "https://github.com/virdx/mcdino/issues"
+Paper = "https://arxiv.org/abs/2612.36713"
+
 [project.optional-dependencies]
 dev = [
     "pytest",

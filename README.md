@@ -7,12 +7,12 @@
 <p align="center">
   <a href="https://arxiv.org/abs/2612.36713"><img src="https://img.shields.io/badge/arXiv-2612.36713-b31b1b.svg" alt="arXiv"></a>
   <a href="https://colab.research.google.com/github/virdx/mcdino/blob/main/examples/quickstart.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue.svg" alt="License: Apache 2.0"></a>
+  <a href="https://github.com/virdx/mcdino/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue.svg" alt="License: Apache 2.0"></a>
   <img src="https://img.shields.io/badge/python-3.11%2B-blue.svg" alt="Python 3.11+">
 </p>
 
 <p align="center">
-  <img src="assets/teaser.png" alt="mcDINO overview: (a) pretraining scale vs. channel flexibility, (b) early, mid and late fusion, (c) results on 16 benchmarks" width="900">
+  <img src="https://raw.githubusercontent.com/virdx/mcdino/main/assets/teaser.png" alt="mcDINO overview: (a) pretraining scale vs. channel flexibility, (b) early, mid and late fusion, (c) results on 16 benchmarks" width="900">
 </p>
 
 mcDINO adapts DINOv3 to multichannel scientific images, such as MRI
@@ -27,7 +27,7 @@ competitive with or better than domain foundation models and specialized
 models trained from scratch (figure above, panel c).
 
 <p align="center">
-  <img src="assets/method.png" alt="The mcDINO architecture" width="620">
+  <img src="https://raw.githubusercontent.com/virdx/mcdino/main/assets/method.png" alt="The mcDINO architecture" width="620">
 </p>
 
 ## Installation
@@ -69,14 +69,14 @@ image is a float tensor with `H` and `W` as multiples of 16. The target is a
 class index, a multi-label vector, or an integer mask with the spatial shape
 of the image.
 
-The [quickstart notebook](examples/quickstart.ipynb) runs this example on a
+The [quickstart notebook](https://github.com/virdx/mcdino/blob/main/examples/quickstart.ipynb) runs this example on a
 small synthetic dataset. For more detail:
 
 - The dataset format, the metrics and the options of the training loop are
-  in the docstring of [`mcdino/train.py`](src/mcdino/train.py).
+  in the docstring of [`mcdino/train.py`](https://github.com/virdx/mcdino/blob/main/src/mcdino/train.py).
 - The training settings of the paper, the early, late and continuous fusion
   baselines, and a label-free check of the fusion depth for new data are in
-  [`experiments/`](experiments), together with the code behind the results of
+  [`experiments/`](https://github.com/virdx/mcdino/tree/main/experiments), together with the code behind the results of
   the paper.
 
 ## Citation
@@ -94,6 +94,6 @@ If you use mcDINO in your research, please cite:
 
 ## License
 
-The mcDINO code is under the [Apache License 2.0](LICENSE). The DINOv3
+The mcDINO code is under the [Apache License 2.0](https://github.com/virdx/mcdino/blob/main/LICENSE). The DINOv3
 weights are not part of it: they are under the DINOv3 License of Meta, see
-[NOTICE](NOTICE).
+[NOTICE](https://github.com/virdx/mcdino/blob/main/NOTICE).
